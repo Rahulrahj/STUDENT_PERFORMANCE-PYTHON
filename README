@@ -1,0 +1,40 @@
+ Student Performance Data Analysis Using Python
+
+ Project Overview
+This project focuses on analyzing student academic performance using Python and its data analysis libraries. The objective is to understand student performance, identify top-performing students, and discover useful insights through data analysis and visualization.
+
+ TECHNOLOGY USED
+ *Python
+ *Pandas
+ *NumPy
+ *Matplotlib
+
+ DATASET
+* Student Performance Dataset
+* 100 Student Records
+* Contains student academic and demographic information.
+
+ KEY ANALYSIS
+1. Data Cleaning and Preprocessing
+2.Student Performance Analysis
+3.Subject-wise Marks Analysis
+4.Top 3 Students Based on Total Marks
+5.Gender Distribution Analysis
+6.Statistical Analysis
+7.Data Visualization
+
+KEY SKILL DEMONISTERED
+- Data Cleaning
+- Data Manipulation
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Data Visualization
+- Python Programming
+
+## Project Outcome
+Successfully analyzed student academic data, identified top-performing students, and explored performance patterns using Python libraries.
+
+## Author
+Rahulraj R 
+
+**Domain:** Data Analytics
